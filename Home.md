@@ -4,3 +4,7 @@ A few articles you might like:
 * [Setup](...)
 * [The framework](...)
 * [Config files](...)
+
+Quick-Navigation
+* [Progress Board](https://github.com/users/zManuu/projects/5/views/1)
+* [Structure drawing](https://app.eraser.io/workspace/i0w4LQC7ZDzmc5JVdRBQ)
