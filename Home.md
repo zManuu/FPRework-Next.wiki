@@ -1,7 +1,7 @@
 Welcome to the FPRework-Next wiki!
 
 A few articles you might like:
-* [Setup](...)
+* [Setup](https://github.com/zManuu/FPRework-Next/wiki/Setup)
 * [The framework](...)
 * [Config files](...)
 
