@@ -1,5 +1,3 @@
-### Setup
-
 How does the setup for the server work?  
 I have a few points you should follow to ensure a clean setup:
 
