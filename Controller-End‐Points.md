@@ -1,5 +1,3 @@
-## Controller End-Points
-
 This article will help you understand what end-points are available for controllers.
 
 ### Bukkit-Events
