@@ -11,7 +11,7 @@ The frameworks base function is the combined use of controllers and services.
 To setup a controller, simply create a class in the [`modules` package](https://github.com/zManuu/FPRework-Next/tree/master/source/src/main/java/de/fantasypixel/rework/modules) and use the [`Controller` annotation](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/provider/Controller.java) on that class.
 
 More about controllers:
-[Controller End-Points](...)
+[Controller End-Points](https://github.com/zManuu/FPRework-Next/wiki/Controller-End%E2%80%90Points)
 
 **Services** however should provide the game-logic. They serve as the connection between controllers and "back-end" functionality like access to the db, config files, etc.  
 They can also access on another in _service-2-service hooks_.  
@@ -20,4 +20,4 @@ This class will now act as a Service-Provider. Then you'll need to hook your cre
 To do so, create a field in a controller class with the serviceProvider-type you just setup and use the [`Service` annotation](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/provider/Service.java).
 
 More about services:
-[Service End-Points](...)
+[Service End-Points (TODO)](...)
