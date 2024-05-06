@@ -2,7 +2,8 @@ Welcome to the FPRework-Next wiki!
 
 A few articles you might like:
 * [Setup](https://github.com/zManuu/FPRework-Next/wiki/Setup)
-* [Configuration](...)
+* [Feature overview (TODO)](...)
+* [Configuration (TODO)](...)
 * [The framework](https://github.com/zManuu/FPRework-Next/wiki/The-framework)
 
 Quick-Navigation
