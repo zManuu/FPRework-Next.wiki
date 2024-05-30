@@ -14,8 +14,8 @@ Make sure you have access to the following tools, runtimes:
 
 Follow those steps first before setting up a new server:
 
-1. Run the spigot build-tools with `java -jar BuildTools.jar --rev 1.19.2`. (1.19.2 is the currently supportet minecraft version)
-2. Copy the generated ```spigot-1.19.2.jar``` to the [server directory](/server/).
+1. Run the spigot build-tools with `java -jar BuildTools.jar --rev 1.19.4`. (1.19.4 is the currently supportet minecraft version)
+2. Copy the generated ```spigot-1.19.4.jar``` to the [server directory](/server/).
 3. Build the plugin with the maven goal ```package```.
 4. Create a database (On linux, use `mysql` -> ``create database `fp-next`;``).
 4. Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
