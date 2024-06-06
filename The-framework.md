@@ -1,3 +1,8 @@
+## Related Articles
+[Controller End-Points](https://github.com/zManuu/FPRework-Next/wiki/Controller-End%E2%80%90Points)  
+[The pom.xml](https://github.com/zManuu/FPRework-Next/wiki/...)  
+[Required plugins](https://github.com/zManuu/FPRework-Next/wiki/...)
+
 ## General
 
 The framework manages all the game-logic by simplifying the "back-end" code like access to the db, config files, etc.  
