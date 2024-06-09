@@ -18,8 +18,21 @@ Follow those steps first before setting up a new server:
 2. Copy the generated ```spigot-1.19.4.jar``` to the [server directory](/server/).
 3. Build the plugin with the maven goal ```package```.
 4. Create a database (On linux, use `mysql` -> ``create database `fp-next`;``).
-4. Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
-5. Change the [database connection settings](server/plugins/FP-Next/config/database.json) to connect to your MySQL db.
+4. Database
+    - Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
+    - Create the following environment variables:
+        - `FP_NEXT_DATABASE_HOST`
+        - `FP_NEXT_DATABASE_PORT`
+        - `FP_NEXT_DATABASE_USER`
+        - `FP_NEXT_DATABASE_PASSWORD` optional (-> no password specified)
+        - `FP_NEXT_DATABASE_NAME`
+5. Discord
+    - Create a discord-server
+    - [Create a discord-bot](https://discord.com/developers/applications/)
+    - Enable all the Privileged Gateway Intents (in the bot tab)
+    - Invite your bot to your server: `https://discord.com/api/oauth2/authorize?client_id={???}&permissions=8&scope=bot%20applications.commands
+`
+    - Create a new environment variable: `FP_NEXT_DISCORD_CLIENT_TOKEN` with the discord-client-token.
 6. Change the [web-server port](server/plugins/FP-Next/config/web.json) to an unused port.
 7. Start the server with the start script (`start.sh` for linux, `start.bat` for windows).
 
