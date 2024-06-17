@@ -8,7 +8,7 @@ Make sure you have access to the following tools, runtimes:
 1. **java & maven**. Currently, **java 17** is used
 2. [**spigot build-tools**](https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar)
 3. **SSH-Key for github** (to generate one, use `ssh-keygen -t rsa -C "<EMAIL>"`)
-4. A MySQL / MariaDB server
+4. A MySQL / MariaDB / PostgreSQL / SQLite database
 
 ## Setup
 
@@ -21,11 +21,13 @@ Follow those steps first before setting up a new server:
 4. Database
     - Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
     - Create the following environment variables:
-        - `FP_NEXT_DATABASE_HOST`
-        - `FP_NEXT_DATABASE_PORT`
-        - `FP_NEXT_DATABASE_USER`
-        - `FP_NEXT_DATABASE_PASSWORD` optional (-> no password specified)
-        - `FP_NEXT_DATABASE_NAME`
+        - ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them. ⚠
+        - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
+        - `FP_NEXT_DATABASE_HOST` used for MYSQL, POSTGRESQL
+        - `FP_NEXT_DATABASE_PORT` used for MYSQL, POSTGRESQL
+        - `FP_NEXT_DATABASE_USER` used for MYSQL, POSTGRESQL
+        - `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
+        - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
 5. Discord
     - Create a discord-server
     - [Create a discord-bot](https://discord.com/developers/applications/)
