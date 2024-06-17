@@ -20,6 +20,7 @@ Follow those steps first before setting up a new server:
 4. Create a database (On linux, use `mysql` -> ``create database `fp-next`;``).
 4. Database
     - Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
+    - To migrate from mysql to sqlite, use this python project: https://pypi.org/project/mysql-to-sqlite3/
     - Create the following environment variables:
         - ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them. ⚠
         - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
