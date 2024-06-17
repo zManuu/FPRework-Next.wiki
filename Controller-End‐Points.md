@@ -19,9 +19,11 @@ public void onPlayerJoin(PlayerJoinEvent event) {
 
 ### Build-in events
 
-There are a few build-in events controllers have access to - [`OnEnable`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/OnEnable.java) and [`OnDisable`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/OnDisable.java).  
-Just use the annotation on a method returning void and the event will be triggered on enable / disable.  
-
+There are a few build-in events controllers have access to:  
+<br>[`OnEnable`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/OnEnable.java)
+<br>[`OnDisable`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/OnDisable.java)
+<br>[`BeforeReload`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/BeforeReload.java)<br>[`AfterReload`](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/events/AfterReload.java)
+<br><br>
 An example:
 ```java
 @OnDisable
