@@ -10,7 +10,7 @@ Please verify you have correctly installed your database of choice.
 
 Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (⚠ it is a mysql-export ⚠).
 - MySQL: `source <path to fp-next.sql>`
-- SQLite: Use [this tool](https://pypi.org/project/mysql-to-sqlite3/) to convert the blueprint, then import with `.read`.
+- SQLite: Setup a MySQL-DB and use [this tool](https://pypi.org/project/mysql-to-sqlite3/) to import the data into the sqlite: `mysql2sqlite -f .\fp-next.db -d fp-next -u root -p`.
 - PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql (-f) <path to fp-next.sql> <databasename>`.
 
 ## Using the database (internal)
