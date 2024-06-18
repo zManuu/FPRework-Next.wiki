@@ -3,7 +3,7 @@
 The database only holds disposable, dynamic data like accounts, loot-chests, skill-binds, etc.  
 All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataContainers` (wiki to be created).
 
-## Using the database
+## Using the database (internal)
 
 ### SQL Table
 
