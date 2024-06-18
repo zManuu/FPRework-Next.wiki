@@ -3,6 +3,16 @@
 The database only holds disposable, dynamic data like accounts, loot-chests, skill-binds, etc.  
 All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataContainers` (wiki to be created).
 
+## Setup the database
+
+There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
+Please verify you have correctly installed your database of choice.
+
+Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (⚠ it is a mysql-export ⚠).
+- MySQL: `source <path to fp-next.sql>`
+- SQLite: Use [this tool](https://pypi.org/project/mysql-to-sqlite3/) to convert the blueprint, then import with `.read`.
+- PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql (-f) <path to fp-next.sql> <databasename>`.
+
 ## Using the database (internal)
 
 ### SQL Table
