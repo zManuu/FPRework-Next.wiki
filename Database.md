@@ -8,12 +8,25 @@ All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataCo
 There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
 Please verify you have correctly installed your database of choice.  
 
-⚠ The mainly supported DB-System is MySQL! ⚠  
+⚠ The mainly supported DB-System is MySQL!  
 
-Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (⚠ it is a mysql-export ⚠).
-- MySQL: `source <path to fp-next.sql>`
-- SQLite: Setup a MySQL-DB and use [this tool](https://pypi.org/project/mysql-to-sqlite3/) to import the data into the sqlite: `mysql2sqlite -f .\fp-next.db -d fp-next -u root -p`.
+Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (it is a mysql-export).
+- MySQL: Linux: `source <path to fp-next.sql>`
+- SQLite: Use [this online tool](https://www.rebasedata.com/convert-mysql-to-sqlite-online) to to convert the blueprint to a working database.
 - PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql (-f) <path to fp-next.sql> <databasename>`.
+
+Create the following environment variables:  
+⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
+- `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
+- `FP_NEXT_DATABASE_HOST` used for MYSQL, POSTGRESQL
+- `FP_NEXT_DATABASE_PORT` used for MYSQL, POSTGRESQL
+- `FP_NEXT_DATABASE_USER` used for MYSQL, POSTGRESQL
+- `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
+- `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
+
+
+***
+
 
 ## Using the database (internal)
 
@@ -30,7 +43,6 @@ CREATE TABLE `accounts` (
   `lastLogin` varchar(19) DEFAULT NULL,
   PRIMARY KEY (`id`)
 );
-
 ```
 
 ### Creating an entity-class
