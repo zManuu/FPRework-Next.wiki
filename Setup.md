@@ -18,17 +18,7 @@ Follow those steps first before setting up a new server:
 2. Copy the generated ```spigot-1.19.4.jar``` to the [server directory](/server/).
 3. Build the plugin with the maven goal ```package```.
 4. Create a database (On linux, use `mysql` -> ``create database `fp-next`;``).
-4. Database
-    - Import the [database blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (On linux, use `mysql fp-next <fp-next.sql`).
-    - To migrate from mysql to sqlite, use this python project: https://pypi.org/project/mysql-to-sqlite3/
-    - Create the following environment variables:
-        - ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them. ⚠
-        - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
-        - `FP_NEXT_DATABASE_HOST` used for MYSQL, POSTGRESQL
-        - `FP_NEXT_DATABASE_PORT` used for MYSQL, POSTGRESQL
-        - `FP_NEXT_DATABASE_USER` used for MYSQL, POSTGRESQL
-        - `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
-        - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
+4. [**Database**](https://github.com/zManuu/FPRework-Next/wiki/Database#setup)
 5. Discord
     - Create a discord-server
     - [Create a discord-bot](https://discord.com/developers/applications/)
