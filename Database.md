@@ -14,7 +14,7 @@ There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/instal
 **3.** Import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (it is a mysql-export).
 - MySQL (Linux): `source <path to fp-next.sql>`
 - SQLite: Use [this online tool](https://www.rebasedata.com/convert-mysql-to-sqlite-online) to to convert the blueprint to a working database.
-- PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql -f <path to fp-next.sql> <databasename>`.
+- PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql -f <path to fp-next.sql>`.
 
 **4.** Create the following environment variables:  
 - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
