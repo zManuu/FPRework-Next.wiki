@@ -5,17 +5,18 @@ All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataCo
 
 ## Setup the database
 
-There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
-Please verify you have correctly installed your database of choice.  
-
 ⚠ The mainly supported DB-System is MySQL!  
+There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
+**1.** Please verify you have correctly installed your database of choice.  
 
-Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (it is a mysql-export).
-- MySQL: Linux: `source <path to fp-next.sql>`
+**2.** Create a database.
+
+**3.** Import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (it is a mysql-export).
+- MySQL (Linux): `source <path to fp-next.sql>`
 - SQLite: Use [this online tool](https://www.rebasedata.com/convert-mysql-to-sqlite-online) to to convert the blueprint to a working database.
 - PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql (-f) <path to fp-next.sql> <databasename>`.
 
-Create the following environment variables:  
+**4.** Create the following environment variables:  
 - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
 - `FP_NEXT_DATABASE_HOST` used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_PORT` used for MYSQL, POSTGRESQL
@@ -24,6 +25,7 @@ Create the following environment variables:
 - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
 
 ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
+
 
 ***
 
