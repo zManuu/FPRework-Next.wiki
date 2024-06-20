@@ -3,7 +3,7 @@
 The database only holds disposable, dynamic data like accounts, loot-chests, skill-binds, etc.  
 All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataContainers` (wiki to be created).
 
-## Setup the database
+## Setup
 
 ⚠ The mainly supported DB-System is MySQL!  
 There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
