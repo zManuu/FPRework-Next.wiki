@@ -6,7 +6,9 @@ All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataCo
 ## Setup the database
 
 There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
-Please verify you have correctly installed your database of choice.
+Please verify you have correctly installed your database of choice.  
+
+⚠ The mainly supported DB-System is MySQL! ⚠  
 
 Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (⚠ it is a mysql-export ⚠).
 - MySQL: `source <path to fp-next.sql>`
