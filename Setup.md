@@ -26,5 +26,5 @@ Follow those steps first before setting up a new server:
 `
     - Create a new environment variable: `FP_NEXT_DISCORD_CLIENT_TOKEN` with the discord-client-token.
 6. Change the [web-server port](https://github.com/zManuu/FPRework-Next/blob/master/server/plugins/FP-Next/config/web.json) to an unused port.
-7. Start the server with the start script (`start.sh` for linux, `start.bat` for windows).
+7. Start the server with the start script (`start.sh` / `start.bat`).
 
