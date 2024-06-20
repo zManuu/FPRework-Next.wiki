@@ -22,6 +22,7 @@ Create the following environment variables:
 - `FP_NEXT_DATABASE_USER` used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
+
 ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
 
 ***
