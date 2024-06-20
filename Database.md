@@ -16,14 +16,13 @@ Then, import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/ma
 - PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql (-f) <path to fp-next.sql> <databasename>`.
 
 Create the following environment variables:  
-⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
 - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
 - `FP_NEXT_DATABASE_HOST` used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_PORT` used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_USER` used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
-
+⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
 
 ***
 
