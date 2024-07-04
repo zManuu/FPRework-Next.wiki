@@ -5,16 +5,15 @@ All static data like Spawners, Savepoints, Shops, ... are managed by `JsonDataCo
 
 ## Setup
 
-⚠ The mainly supported DB-System is MySQL!  
 There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/installer/), [SQLite](https://www.sqlite.org/download.html) & [PostgreSQL](https://www.postgresql.org/download/).  
 **1.** Please verify you have correctly installed your database of choice.  
 
 **2.** Create a database.
 
-**3.** Import the [sql blueprint](https://github.com/zManuu/FPRework-Next/blob/master/fp-next.sql) (it is a mysql-export).
-- MySQL (Linux): `source <path to fp-next.sql>`
-- SQLite: Use [this online tool](https://www.rebasedata.com/convert-mysql-to-sqlite-online) to to convert the blueprint to a working database.
-- PostgreSQL: Use [this online tool](http://www.sqlines.com/online) to convert the blueprint, then import with `psql -f <path to fp-next.sql>`.
+**3.** Import the sql blueprint.
+- MySQL: `source <path>` [mysql export](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-mysql.sql)
+- SQLite: ???.
+- PostgreSQL: `psql -d <database> -f <path>` [postgresql export](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-psql.sql)
 
 **4.** Create the following environment variables:  
 - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
@@ -24,7 +23,7 @@ There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/instal
 - `FP_NEXT_DATABASE_PASSWORD` optional (-> password null) used for MYSQL, POSTGRESQL
 - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
 
-⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST as the mechanism requires all of them.
+⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST, etc., as the mechanism requires all of them.
 
 
 ***
@@ -75,7 +74,7 @@ public class Account {
 ### Using DataRepo & DataRepoProvider
 
 To access the database, you'll need a [**Service**](https://github.com/zManuu/FPRework-Next/blob/master/source/src/main/java/de/fantasypixel/rework/framework/provider/ServiceProvider.java) (see [**Controllers, Services**](https://github.com/zManuu/FPRework-Next/wiki/The-framework#controllers-services)).  
-Simply use the DataRepo annotation an a DataRepoProvider<`E`> where `E` is the entity-type you just created.  
+Simply use the DataRepo annotation on a DataRepoProvider<`E`> where `E` is the entity-type you just created.  
 An example:
 ```java
 @DataRepo private DataRepoProvider<Account> accountRepo;
@@ -101,11 +100,11 @@ public void login(@Nonnull Player player, @Nonnull Account account) {
 The query object can be used to specify one or more WHERE statements. See `DataRepoProvider`.
 For instance:
 ```java
+// WHERE accountId = ?
+new Query("accountId", account.getId())
+
+// WHERE accountId = ? AND active = true
 new Query()
   .where("accountId", account.getId())
   .where("active", true)
-
-// or
-
-new Query("accountId", account.getId())
 ```
