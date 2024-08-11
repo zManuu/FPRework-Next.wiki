@@ -10,10 +10,7 @@ There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/instal
 
 **2.** Create a database.
 
-**3.** Import the sql blueprint.
-- MySQL: `source <path>` [mysql export](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-mysql.sql)
-- SQLite: ???.
-- PostgreSQL: `psql -d <database> -f <path>` [postgresql export](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-psql.sql)
+**3.** Import the sql blueprint. [MySQL](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-mysql.sql) [SQLite](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-sqlite.sql) [PostgreSQL](https://github.com/zManuu/FPRework-Next/blob/master/sql/fp-psql.sql)
 
 **4.** Create the following environment variables:  
 - `FP_NEXT_DATABASE_TYPE` the database-type: MYSQL, POSTGRESQL, SQLITE are supported.
@@ -24,6 +21,10 @@ There are 3 DB-Systems available: [MySQL](https://dev.mysql.com/downloads/instal
 - `FP_NEXT_DATABASE_NAME` the db-name (when using SQLite, the path to the db-file)
 
 ⚠ Create all of them! If you are using SQLite, still create FP_NEXT_DATABASE_HOST, etc., as the mechanism requires all of them.
+
+Optional database-configuration:
+- `FP_NEXT_DATABASE_PRELOAD` whether database-entries should be preloaded - `true`/`false`
+- `FP_NEXT_DATABASE_PRELOAD_LIMIT` the limit of entries to preload
 
 
 ***
@@ -46,6 +47,8 @@ CREATE TABLE `accounts` (
 );
 ```
 
+⚠ Be sure to create a table for all database-types.
+
 ### Creating an entity-class
 
 To create an entity-class representing a table, there are 4 rules:
@@ -66,7 +69,7 @@ public class Account {
   private String playerUuid;
   private String name;
   @Nullable private String password;
-  private String lastLogin; // date-time
+  private String lastLogin;
 
 }
 ```
