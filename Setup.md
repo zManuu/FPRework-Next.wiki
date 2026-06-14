@@ -25,6 +25,8 @@ Follow those steps first before setting up a new server:
     - Invite your bot to your server: `https://discord.com/api/oauth2/authorize?client_id={???}&permissions=8&scope=bot%20applications.commands
 `
     - Create a new environment variable: `FP_NEXT_DISCORD_CLIENT_TOKEN` with the discord-client-token.
-6. Change the [web-server port](https://github.com/zManuu/FPRework-Next/blob/master/server/plugins/FP-Next/config/web.json) to an unused port.
-7. Start the server with the start script (`start.sh` / `start.bat`).
+6. Dependencies
+    - [Citizens](https://ci.citizensnpcs.co/job/Citizens2/) must be downloaded and placed into the plugins directory.
+7. Change the [web-server port](https://github.com/zManuu/FPRework-Next/blob/master/server/plugins/FP-Next/config/web.json) to an unused port.
+8. Start the server with the start script (`start.sh` / `start.bat`).
 
